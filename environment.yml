@@ -1,4 +1,4 @@
-name: normits_lu
+name: NorCOM
 channels:
   - conda-forge
 dependencies:
@@ -9,13 +9,13 @@ dependencies:
   - numpy<2
   - pyyaml=6.0.1
   - seaborn=0.13.2
-  - matplotlib=3.9.1
+  - matplotlib=3.10.6
   # Setup for interactive maps
   - folium=0.17.0
   - mapclassify=2.5.0
   # Only used for memory usage tracking
   - psutil=6.1.0
   - pip:
-      - git+https://github.com/Transport-for-the-North/caf.base
+      - git+https://github.com/Transport-for-the-North/caf.base@env_var_cache
       - git+https://github.com/Transport-for-the-North/caf.space
-      - git+https://github.com/Transport-for-the-North/caf.brain@machine_vision
+      - git+https://github.com/Transport-for-the-North/caf.brain@dev_post_review # machine vision branch no long exists
